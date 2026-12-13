@@ -5,6 +5,7 @@ Uzdevums un prasības: [RULES.md](RULES.md).
 | Mape | Programma |
 |---|---|
 | [AnastasijaPlotnikova](AnastasijaPlotnikova/) | `ConwayGameLife_ap25232.py` |
+| [artur_litvinov](artur_litvinov/) | `game_of_life.py` |
 | [arturs_28](arturs_28/) | `life-arturs.py` |
 | [Atinava](Atinava/) | `life.py` |
 | [eduards](eduards/) | `game-of-life.py` |
