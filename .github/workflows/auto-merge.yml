@@ -65,7 +65,7 @@ jobs:
           BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -euo pipefail
-          git ls-files -z | grep -zE '(^|/)__pycache__/|\.py[co]$' \
+          git ls-files -z | { grep -zE '(^|/)__pycache__/|\.py[co]$' || true; } \
             | xargs -0 -r git rm --cached --quiet --
           if git diff --cached --quiet; then
             echo "No Python cache files tracked, nothing to clean"
