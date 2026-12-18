@@ -88,3 +88,33 @@ Pirms katra darba ielādē jaunākos uzdevumus un citu darbus:
 2. VS Code **Source Control** nospied zilo pogu **Sync Changes** (vai terminālī ieraksti `git pull`).
 
 Ja **Sync fork** ziņo par konfliktu un tavs darbs jau ir oficiālajā repozitorijā, izvēlies **Discard commits**.
+
+## Jaunākā versija citā datorā
+
+Ja strādā vairākos datoros, pirms darba otrā datorā ielādē jaunāko versiju no GitHub:
+
+```
+git fetch origin
+git reset --hard origin/main
+git clean -fd
+```
+
+Pēc šīm komandām mape būs tieši tāda pati kā `origin/main` GitHub.
+
+**Uzmanību, šīs komandas neatgriezeniski izdzēš lokālās izmaiņas:**
+
+- `git reset --hard` izdzēš visas nesaglabātās (ne-commit) izmaiņas failos, kas jau ir repozitorijā.
+- `git reset --hard` izdzēš arī lokālos commit, kas nav aizsūtīti ar `git push`.
+- `git clean -fd` izdzēš jaunus failus un mapes, kas vēl nav pievienoti ar `git add`, piemēram, tikko izveidotu `bot.py`.
+- Faili, kas minēti `.gitignore` (dati mapē `data/`, `*.csv`, uztrenētie svari `*.pt` un `*.keras`, `.venv/`), paliek, jo `git clean` bez `-x` tos neaiztiek.
+
+Pirms palaišanas pārbaudi, vai nekas netiks pazaudēts:
+
+```
+git status                  # nesaglabātās izmaiņas un jaunie faili
+git log origin/main..HEAD   # lokālie commit, kas nav GitHub
+git clean -nd               # ko izdzēstu git clean (neko nedzēš)
+```
+
+Ja kaut ko gribi paturēt, pirms aiziešanas no pirmā datora izpildi `git add`, `git commit` un `git push`,
+vai arī noglabā izmaiņas ar `git stash -u` un vēlāk atjauno ar `git stash pop`.
