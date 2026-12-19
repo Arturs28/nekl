@@ -2,19 +2,18 @@
 
 ## Iesniegtie darbi
 
-Atjaunots 2026-12-12. **X** — darba faili ir repozitorijā, **–** — nav iesniegts, tukša rūtiņa — darbs vēl nav uzdots.
+Atjaunots 2026-12-19. **X** — darba faili ir repozitorijā, **–** — nav iesniegts, tukša rūtiņa — darbs vēl nav uzdots.
 Tabula rāda tikai to, vai darbs ir iesniegts, nevis tā vērtējumu.
 Piezīmēs zem tabulas norādīti arī liekie faili un tas, kas vēl jāizlabo.
 
 | Students | Game of Life | Labirints | Tic-Tac-Toe | Blackjack | IMDB | Ceļa zīmes | Čūska |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | [Anastasija](https://github.com/anasteti4ka) | X | X | X | X |  |  |  |
-| [Artur](https://github.com/firuzmax) | – | X | X | X | X |  | X |
 | [Arturs](https://github.com/Arturs28) | X | X | X ² | X |  |  |  |
 | [Atinava](https://github.com/Atinava) | X | X | – | – |  |  |  |
 | [Elizabete](https://github.com/Elizabeeeth55) | X | – | X | X |  |  | X |
 | [Jānis](https://github.com/Janis9012) | X | X | X | X |  |  |  |
-| [Kitija](https://github.com/kb17182) | – | – | X ³ | – |  |  |  |
+| [Kitija](https://github.com/kb17182) | X ⁶ | – | X ³ | X |  |  |  |
 | [Marta](https://github.com/medinika33-blip) | X | X | X | X |  |  | X |
 | [Odrija](https://github.com/Odijs123) | X ⁵ | – | X | X |  |  |  |
 | [Oskars](https://github.com/pullaoskars) | X | X | X ⁴ | X |  |  |  |
@@ -29,6 +28,9 @@ Piezīmēs zem tabulas norādīti arī liekie faili un tas, kas vēl jāizlabo.
 ⁴ Ir arī pārlūkā spēlējama versija (`index.html`, `game.js`, `style.css`).
 
 ⁵ Simulācijas loģika atdalīta no saskarnes (`life_model.py`), un tai ir testi (`test_life_model.py`); ir arī divu spēlētāju režīms.
+
+
+⁶ Game of Life programma ir failā `bot.py`; labāks nosaukums būtu `game_of_life.py`.
 
 Ja tavs darbs ir gatavs, bet tabulā nav atzīmēts, iesūti to ar Pull Request.
 
