@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IMDB sentimenta klasifikatora atskaite</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f8; color: #20242a; }
+    main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    h1, h2 { color: #183b65; }
+    .summary { display: flex; gap: 16px; flex-wrap: wrap; }
+    .card { background: white; border-radius: 8px; padding: 18px; box-shadow: 0 2px 8px #0002;
+             flex: 1; min-width: 220px; }
+    .metric { font-size: 2rem; font-weight: bold; color: #2676bd; }
+    section { background: white; border-radius: 8px; padding: 20px; margin: 20px 0;
+               box-shadow: 0 2px 8px #0002; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccd3da; padding: 8px; text-align: left; }
+    th { background: #eaf1f8; }
+    img { max-width: 100%; height: auto; display: block; margin: 12px auto; }
+    .errors { line-height: 1.55; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>IMDB sentimenta klasifikatora atskaite</h1>
+  <p>Atsauksmes klasificē kā pozitīvas (1) vai negatīvas (0).</p>
+  <div class="summary">
+    <div class="card">Gala modelis<strong>Tuned LR C=4</strong></div>
+    <div class="card">Accuracy<div class="metric">90.47%</div></div>
+    <div class="card">F1-score<div class="metric">90.49%</div></div>
+  </div>
+
+  <section>
+    <h2>Eksperimentu salīdzinājums</h2>
+    <img src="experiments.png" alt="Eksperimentu Accuracy un F1 salīdzinājums">
+    <table>
+      <thead><tr><th>Eksperiments</th><th>Accuracy</th><th>F1</th></tr></thead>
+      <tbody><tr><td>Baseline 1-g, 5k</td><td>0.8872</td><td>0.8876</td></tr><tr><td>Bigrammas 1-2, 5k</td><td>0.8920</td><td>0.8925</td></tr><tr><td>Vārdnīca 20k</td><td>0.8997</td><td>0.9001</td></tr><tr><td>Bez stop-vārdiem</td><td>0.8965</td><td>0.8971</td></tr><tr><td>Stopwords english</td><td>0.8852</td><td>0.8860</td></tr><tr><td>Naive Bayes</td><td>0.8704</td><td>0.8666</td></tr><tr><td>Tuned LR C=4</td><td>0.9047</td><td>0.9049</td></tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Vissvarīgākie pozitīvie un negatīvie vārdi/frāzes</h2>
+    <img src="top_words.png" alt="Top pozitīvie un negatīvie vārdi">
+  </section>
+
+  <section>
+    <h2>Kļūdu matrica</h2>
+    <img src="confusion_matrix.png" alt="Kļūdu matrica">
+  </section>
+
+  <section>
+    <h2>Kļūdu ar vislielāko pārliecību analīze</h2>
+    <div class="errors"># Trīs kļūdas ar vislielāko pārliecību<br><br>1. Ieraksts #4118: patiesā 0, prognoze 1, pārliecība 99.0%.<br><br>This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a masterpiece!<br><br>2. Ieraksts #6245: patiesā 0, prognoze 1, pārliecība 99.0%.<br><br>Mickey Rourke hunts Diane Lane in Elmore Leonard&#x27;s Killshot It is not like Mickey Rourke ever really disappeared. He has had a steady string of appearances before he burst back on the scene. He was memorable in: Domino, Sin City, Man on Fire, Once Upon a Time in Mexico, and Get Carter. But in his powerful dramatic performance in The Wrestler (2008), we see a full blown presentation of the character only hinted at in Get Carter. Whenever we get to know him, Rourke remains a cool, but sleazy, muscle bound slim ball.&lt;br /&gt;&lt;br /&gt;This is an Elmore Leonard story, and production. Leonard wrote such notable movies as taunt western thriller 3:10 to Yuma, Be Cool, Jackie Brown, Get Shorty, 52 Pick-Up, and Joe Kidd. This means that we get tough guys, some good, some not so good.&lt;br /&gt;&lt;br /&gt;It also means we get tight, realistic plots with characters doing what is best for them in each situation, weaving complications into violent conclusions. Killshot is no different. Tough, slim ball killer Rourk<br><br>3. Ieraksts #12061: patiesā 0, prognoze 1, pārliecība 98.6%.<br><br>This movie was pure genius. John Waters is brilliant. It is hilarious and I am not sick of it even after seeing it about 20 times since I bought it a few months ago. The acting is great, although Ricki Lake could have been better. And Johnny Depp is magnificent. He is such a beautiful man and a very talented actor. And seeing most of Johnny&#x27;s movies, this is probably my favorite. I give it 9.5/10. Rent it today!<br></div>
+  </section>
+
+  <section>
+    <h2>Modeļa pārliecības sadalījums</h2>
+    <img src="confidence_histogram.png" alt="Modeļa pārliecības histogramma">
+  </section>
+
+  <section>
+    <h2>ROC un Precision-Recall līknes</h2>
+    <img src="roc_pr.png" alt="ROC un Precision-Recall līknes">
+  </section>
+
+  <section>
+    <h2>Vārdu mākoņi</h2>
+    <img src="positive_wordcloud.png" alt="Pozitīvo atsauksmju vārdu mākonis">
+    <img src="negative_wordcloud.png" alt="Negatīvo atsauksmju vārdu mākonis">
+  </section>
+
+  <section>
+    <h2>Atsauksmes garuma ietekme</h2>
+    <img src="length_effect.png" alt="Atsauksmes garuma ietekmes grafiks">
+  </section>
+
+  <section>
+    <h2>Teksta rentgens</h2>
+    <p><a href="text_xray.html">Atvērt teksta rentgena HTML failu</a></p>
+  </section>
+</main>
+</body>
+</html>
