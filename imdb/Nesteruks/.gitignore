@@ -1,0 +1,12 @@
+.runtime/
+python.zip
+get-pip.py
+.cache/
+data/
+artifacts/
+__pycache__/
+.venv/
+*.log
+!.vscode/
+!.vscode/settings.json
+exports/

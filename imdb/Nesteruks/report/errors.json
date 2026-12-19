@@ -1,0 +1,212 @@
+[
+  {
+    "index": 6245,
+    "text": "Mickey Rourke hunts Diane Lane in Elmore Leonard's Killshot It is not like Mickey Rourke ever really disappeared. He has had a steady string of appearances before he burst back on the scene. He was memorable in: Domino, Sin City, Man on Fire, Once Upon a Time in Mexico, and Get Carter. But in his powerful dramatic performance in The Wrestler (2008), we see a full blown presentation of the character only hinted at in Get Carter. Whenever we get to know him, Rourke remains a cool, but sleazy, muscle bound slim ball.<br /><br />This is an Elmore Leonard story, and production. Leonard wrote such notable movies as taunt western thriller 3:10 to Yuma, Be Cool, Jackie Brown, Get Shorty, 52 Pick-Up, and Joe Kidd. This means that we get tough guys, some good, some not so good.<br /><br />It also means we get tight, realistic plots with characters doing what is best for them in each situation, weaving complications into violent conclusions. Killshot is no different. Tough, slim ball killer Rourke stalks unhappily married witness Lane. Think History of Violence meets No Country for Old Men. It is not as intense, bloody or gory as those two, but it is almost as good. If you like those two, including David Croneberg's equally wonderful Eastern Promises, you will like Killshot also.<br /><br />Director John Madden has not done a lot of movies. His last few were enjoyable, if not successful: Proof, Captain Corelli's Mandolin and Shakespeare in Love.<br /><br />Diana Lane hasn't had a powerful movie role since she and Richard Gere gave incredible performances in Unfaithful. Lately she is charming and appealing in romantic stories such as Nights in Rodanthe, Must Love Dogs, and Under the Tuscan Sun. Here she is right on mark, balancing her sexy appeal with reserved tension.<br /><br />This is a small part for Rosario Dawson. Yet Dawson does a good job with it. You see a lot more of Lane, including an underwear scene to rival Sigourney Weaver in Aliens and Nicole Kidman in Eyes Wide Shut.<br /><br />While you are in the crime drama section, also pick up Kiss, Kiss, Bang, Bang, and Gone Baby Gone, and Before the Devil Knows Your Dead. The last has wonderful performances by Phillip Seymour Hoffman, Ethan Hawke, Marisa Tomei and Albert Finney.<br /><br />Killshot flopped at the box office. More is our luck. It is certainly worth a 3-4 dollar rental, if you like this genre. 6/20/2009",
+    "actual": 0,
+    "predicted": 1,
+    "confidence": 0.9929434540283044,
+    "contributions": [
+      [
+        "wonderful",
+        0.32701946974841845
+      ],
+      [
+        "powerful",
+        0.18318573351636444
+      ],
+      [
+        "love",
+        0.16706126729275528
+      ],
+      [
+        "no",
+        -0.16145771093113878
+      ],
+      [
+        "enjoyable",
+        0.15292593583601055
+      ],
+      [
+        "leonard",
+        -0.15090057842973442
+      ],
+      [
+        "also",
+        0.135972057387903
+      ],
+      [
+        "incredible",
+        0.13000969612857285
+      ],
+      [
+        "cool",
+        0.12220053662659885
+      ],
+      [
+        "realistic",
+        0.11384785418474597
+      ],
+      [
+        "performances",
+        0.11274206171320468
+      ],
+      [
+        "best",
+        0.10891161041530492
+      ],
+      [
+        "this is",
+        0.10829982593019212
+      ],
+      [
+        "job",
+        0.10423351733664951
+      ],
+      [
+        "not",
+        -0.10262312957791314
+      ]
+    ],
+    "analysis": "The dataset label is negative, but the review reads largely as a recommendation: it calls the film almost as good as other acclaimed thrillers and worth a rental. Several positive descriptions concern other films or actors, so topic attribution is also difficult. The strongest learned positive signals include wonderful (+0.327), powerful (+0.183), and love (+0.167); love also occurs in movie titles. This may be a text/rating or annotation mismatch rather than a clear failure to understand negative sentiment. The original numeric rating is unavailable here, so label noise cannot be confirmed. We preserve the official label and count this as an error."
+  },
+  {
+    "index": 4118,
+    "text": "This is definitely one of the best Kung fu movies in the history of Cinema. The screenplay is really well done (which is not often the case for this type of movies) and you can see that Chuck (in one of his first role)is a great actor. The final fight with the sherif deputy in the bullring is a masterpiece!",
+    "actual": 0,
+    "predicted": 1,
+    "confidence": 0.9895163096238041,
+    "contributions": [
+      [
+        "great",
+        0.5465976428671785
+      ],
+      [
+        "the best",
+        0.38871678435995016
+      ],
+      [
+        "is great",
+        0.38334347366749705
+      ],
+      [
+        "definitely",
+        0.3458973278180895
+      ],
+      [
+        "masterpiece",
+        0.3267929102365651
+      ],
+      [
+        "best",
+        0.32288283982025295
+      ],
+      [
+        "well done",
+        0.25863031502469447
+      ],
+      [
+        "one of",
+        0.2447395461659966
+      ],
+      [
+        "well",
+        0.21026545653666182
+      ],
+      [
+        "this is",
+        0.18962859677904337
+      ],
+      [
+        "often",
+        0.17896111522645172
+      ],
+      [
+        "which is",
+        0.17617729182105593
+      ],
+      [
+        "kung fu",
+        0.1751667040313569
+      ],
+      [
+        "kung",
+        0.16844843516002925
+      ],
+      [
+        "is definitely",
+        0.1669705623618445
+      ]
+    ],
+    "analysis": "The dataset label is negative while the text explicitly praises the film as one of the best, calls the screenplay well done, and describes the final fight as a masterpiece. The model's positive prediction follows these words: great (+0.547), the best (+0.389), is great (+0.383), and masterpiece (+0.327). The parenthetical not often the case criticizes other films, not this one. The example suggests a rating/text or annotation inconsistency; there is no clear textual evidence establishing sarcasm. Without the original rating we cannot verify the cause. The official label remains unchanged."
+  },
+  {
+    "index": 20621,
+    "text": "This was Laurel and Hardy's last silent film for Roach Studios. However, since the public had a real thirst for \"talkies\", this same short was re-made by the team just a few years later with only a few small plot changes. LAUGHING GRAVY was essentially the same plot except that Stan and Ollie were trying to hide a cute puppy from their grouchy landlord--not a goat like in ANGORA LOVE. This whole goat angle is the worst part of the film. While you could understand the boys wanting to keep a cute little dog (after all, it is snowy outside), why exactly they bring a goat home is just contrived and pointless. According to the plot, the goat followed them home and so they got tired of shooing it away and kept it. Huh?! This just doesn't make any sense--if it had been a giraffe or a cow, would they have done the same thing?! Apart from being an unconvincing plot, the movie itself is pure Laurel and Hardy, with a familiar plot and familiar roles for the comedians. This film features quite a few laughs, but unfortunately isn't one of their better films to wrap up their silent careers. This aspect of their careers just seems to have ended with a whimper.",
+    "actual": 1,
+    "predicted": 0,
+    "confidence": 0.9884176836830865,
+    "contributions": [
+      [
+        "worst",
+        -0.3914450737839076
+      ],
+      [
+        "the worst",
+        -0.3240523625806316
+      ],
+      [
+        "plot",
+        -0.26933637322727316
+      ],
+      [
+        "unfortunately",
+        -0.2385515767091028
+      ],
+      [
+        "pointless",
+        -0.2237961792097293
+      ],
+      [
+        "just",
+        -0.18694190362274973
+      ],
+      [
+        "love this",
+        0.17622198607199657
+      ],
+      [
+        "unconvincing",
+        -0.15731320907623197
+      ],
+      [
+        "love",
+        0.13895863455523882
+      ],
+      [
+        "goat",
+        -0.13116682019413003
+      ],
+      [
+        "just doesn",
+        -0.12456603371913093
+      ],
+      [
+        "is just",
+        -0.1185894792540651
+      ],
+      [
+        "few laughs",
+        -0.11599915591136048
+      ],
+      [
+        "except",
+        -0.10229565041505619
+      ],
+      [
+        "why",
+        -0.10127693954247943
+      ]
+    ],
+    "analysis": "The dataset label is positive, but the review concentrates on criticism of the goat plot and a disappointing end to the duo's silent career. Negative contributions from worst (-0.391), the worst (-0.324), plot (-0.269), unfortunately (-0.239), and pointless (-0.224) dominate. The model may miss the fan's qualified appreciation of familiar Laurel and Hardy comedy and the acknowledged laughs. A rating/text mismatch is also possible. There is a revealing accidental bigram: love this (+0.176) spans the title ANGORA LOVE and the next sentence because punctuation is dropped by tokenization. This illustrates both mixed sentiment and the limits of bag-of-ngrams. The exact cause cannot be established from the review alone."
+  }
+]
