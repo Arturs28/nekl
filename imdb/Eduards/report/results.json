@@ -1,0 +1,346 @@
+{
+ "final_model": "NB-LogReg binārs 1–3, apostrofi, C=4",
+ "test": {
+  "acc": 0.917,
+  "f1": 0.9174129353233831,
+  "prec": 0.9128712871287129,
+  "rec": 0.922,
+  "auc": 0.9722050943999999,
+  "acc_base": 0.88276,
+  "f1_base": 0.882623843658644,
+  "auc_base": 0.9527102719999999
+ },
+ "ci95": [
+  0.91368,
+  0.920201
+ ],
+ "ci95_base": [
+  0.8788389999999999,
+  0.88668
+ ],
+ "mcnemar": {
+  "base_right_final_wrong": 687,
+  "base_wrong_final_right": 1543,
+  "p": 0.0
+ },
+ "confusion_matrix": [
+  [
+   11400,
+   1100
+  ],
+  [
+   975,
+   11525
+  ]
+ ],
+ "experiments": [
+  {
+   "group": "Teksta attīrīšana",
+   "acc": 0.8852,
+   "f1": 0.8865612648221344,
+   "auc": 0.9541478400000001,
+   "features": 85389,
+   "seconds": 2.9017982999794185,
+   "name": "Bez attīrīšanas (neapstrādāts teksts)"
+  },
+  {
+   "group": "Teksta attīrīšana",
+   "acc": 0.8886,
+   "f1": 0.8898556456397073,
+   "auc": 0.9555143999999999,
+   "features": 68475,
+   "seconds": 2.60950610000873,
+   "name": "Bāzes modelis: attīrīts teksts"
+  },
+  {
+   "group": "Teksta attīrīšana",
+   "acc": 0.8886,
+   "f1": 0.8900296150049358,
+   "auc": 0.95662704,
+   "features": 74339,
+   "seconds": 2.886194600025192,
+   "name": "Attīrīts + apostrofi (don't, isn't)"
+  },
+  {
+   "group": "Teksta attīrīšana",
+   "acc": 0.8908,
+   "f1": 0.8920521945432978,
+   "auc": 0.9569044800000001,
+   "features": 68613,
+   "seconds": 2.6999979999964125,
+   "name": "Kopīgā load_data.clean_text (ar atslēgvārdu marķieriem)"
+  },
+  {
+   "group": "Teksta attīrīšana",
+   "acc": 0.8872,
+   "f1": 0.8885815883050178,
+   "auc": 0.95547312,
+   "features": 68474,
+   "seconds": 2.54960349999601,
+   "name": "Attīrīts, bet skaitliskie vērtējumi (7/10 u. c.) izņemti"
+  },
+  {
+   "group": "Vektorizācija",
+   "acc": 0.8826,
+   "f1": 0.8836932831384982,
+   "auc": 0.94948576,
+   "features": 68475,
+   "seconds": 5.482666799973231,
+   "name": "CountVectorizer (vārdu skaits)"
+  },
+  {
+   "group": "Vektorizācija",
+   "acc": 0.8874,
+   "f1": 0.888404360753221,
+   "auc": 0.9501603200000001,
+   "features": 68475,
+   "seconds": 3.8065866000251845,
+   "name": "Binārs (ir / nav)"
+  },
+  {
+   "group": "Vektorizācija",
+   "acc": 0.8886,
+   "f1": 0.8898556456397073,
+   "auc": 0.9555143999999999,
+   "features": 68475,
+   "seconds": 2.590664600022137,
+   "name": "TF-IDF (bāze)"
+  },
+  {
+   "group": "Vektorizācija",
+   "acc": 0.8906,
+   "f1": 0.8916617151911269,
+   "auc": 0.95889712,
+   "features": 68475,
+   "seconds": 2.5280327000073157,
+   "name": "TF-IDF ar sublinear_tf (1 + log tf)"
+  },
+  {
+   "group": "N-grammas",
+   "acc": 0.8886,
+   "f1": 0.8898556456397073,
+   "auc": 0.9555143999999999,
+   "features": 68475,
+   "seconds": 2.7680907999747433,
+   "name": "(1, 1) tikai vārdi"
+  },
+  {
+   "group": "N-grammas",
+   "acc": 0.8942,
+   "f1": 0.8950188529470133,
+   "auc": 0.95829728,
+   "features": 365659,
+   "seconds": 7.110132900008466,
+   "name": "(1, 2) vārdi + pāri"
+  },
+  {
+   "group": "N-grammas",
+   "acc": 0.889,
+   "f1": 0.889815366289458,
+   "auc": 0.95632784,
+   "features": 722214,
+   "seconds": 13.49742700002389,
+   "name": "(1, 3) + trijnieki"
+  },
+  {
+   "group": "N-grammas",
+   "acc": 0.8774,
+   "f1": 0.8792118226600986,
+   "auc": 0.9492668799999999,
+   "features": 324827,
+   "seconds": 5.356148299993947,
+   "name": "(2, 2) tikai pāri"
+  },
+  {
+   "group": "N-grammas",
+   "acc": 0.8824,
+   "f1": 0.8836565096952909,
+   "auc": 0.9517110400000001,
+   "features": 197994,
+   "seconds": 30.21324439998716,
+   "name": "Burtu n-grammas char_wb (2, 5)"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.8508,
+   "f1": 0.852101506740682,
+   "auc": 0.92922528,
+   "features": 1000,
+   "seconds": 8.532842500018887,
+   "name": "max_features = 1 000"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.8852,
+   "f1": 0.8864265927977839,
+   "auc": 0.9543865599999998,
+   "features": 5000,
+   "seconds": 8.692890500009526,
+   "name": "max_features = 5 000"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.895,
+   "f1": 0.8956884561891516,
+   "auc": 0.9604596799999999,
+   "features": 20000,
+   "seconds": 8.675978299987037,
+   "name": "max_features = 20 000"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.8962,
+   "f1": 0.897003373685255,
+   "auc": 0.96081968,
+   "features": 50000,
+   "seconds": 8.851879699970596,
+   "name": "max_features = 50 000"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.896,
+   "f1": 0.8967024235200636,
+   "auc": 0.95939104,
+   "features": 200000,
+   "seconds": 8.983395699993707,
+   "name": "max_features = 200 000"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.8888,
+   "f1": 0.890248716936439,
+   "auc": 0.9554137600000001,
+   "features": 1292705,
+   "seconds": 9.916993200022262,
+   "name": "bez ierobežojuma, min_df = 1"
+  },
+  {
+   "group": "Vārdnīcas izmērs",
+   "acc": 0.8964,
+   "f1": 0.8971405877680699,
+   "auc": 0.95978912,
+   "features": 128892,
+   "seconds": 7.422607799991965,
+   "name": "bez ierobežojuma, min_df = 5"
+  },
+  {
+   "group": "Stop-vārdi",
+   "acc": 0.8942,
+   "f1": 0.8950188529470133,
+   "auc": 0.95829728,
+   "features": 365659,
+   "seconds": 7.951479500043206,
+   "name": "Bez stop-vārdiem (bāze, 1–2)"
+  },
+  {
+   "group": "Stop-vārdi",
+   "acc": 0.8914,
+   "f1": 0.8933411903358869,
+   "auc": 0.9558438400000001,
+   "features": 246552,
+   "seconds": 5.579432300000917,
+   "name": "stop_words='english'"
+  },
+  {
+   "group": "Stop-vārdi",
+   "acc": 0.8946,
+   "f1": 0.8958703813475598,
+   "auc": 0.9584830400000001,
+   "features": 261644,
+   "seconds": 5.891457699995954,
+   "name": "english, bet noliegumi paturēti"
+  },
+  {
+   "group": "Klasifikatori",
+   "acc": 0.8826,
+   "f1": 0.8805696846388607,
+   "auc": 0.9549758399999999,
+   "features": 365659,
+   "seconds": 6.474482899997383,
+   "name": "Multinomial Naive Bayes"
+  },
+  {
+   "group": "Klasifikatori",
+   "acc": 0.8826,
+   "f1": 0.8805696846388607,
+   "auc": 0.9549758399999999,
+   "features": 365659,
+   "seconds": 6.554558100004215,
+   "name": "Complement Naive Bayes"
+  },
+  {
+   "group": "Klasifikatori",
+   "acc": 0.906,
+   "f1": 0.9065606361829026,
+   "auc": 0.9682272000000001,
+   "features": 365659,
+   "seconds": 7.417445100028999,
+   "name": "Loģistiskā regresija"
+  },
+  {
+   "group": "Klasifikatori",
+   "acc": 0.9086,
+   "f1": 0.9091631882329557,
+   "auc": 0.9713584000000001,
+   "features": 365659,
+   "seconds": 7.031133500044234,
+   "name": "Lineārais SVM"
+  },
+  {
+   "group": "Klasifikatori",
+   "acc": 0.9064,
+   "f1": 0.9052631578947369,
+   "auc": 0.97041472,
+   "features": 365659,
+   "seconds": 6.467020199983381,
+   "name": "SGD (modified Huber)"
+  },
+  {
+   "group": "Klasifikatori",
+   "acc": 0.9182,
+   "f1": 0.9190259354583251,
+   "auc": 0.9739700800000001,
+   "features": 752285,
+   "seconds": 18.91733490000479,
+   "name": "NB-LogReg (binārs 1–3, NB svari)"
+  }
+ ],
+ "final_candidates": [
+  {
+   "acc": 0.9092,
+   "f1": 0.909813269765594,
+   "auc": 0.9704024,
+   "features": 366488,
+   "seconds": 8.48301080003148,
+   "name": "TF-IDF 1–2, sublinear, apostrofi, LogReg C=4"
+  },
+  {
+   "acc": 0.9116,
+   "f1": 0.9120222929936306,
+   "auc": 0.97110944,
+   "features": 752285,
+   "seconds": 15.824876300001051,
+   "name": "TF-IDF 1–3, sublinear, apostrofi, LogReg C=8"
+  },
+  {
+   "acc": 0.9182,
+   "f1": 0.9190259354583251,
+   "auc": 0.9739700800000001,
+   "features": 752285,
+   "seconds": 17.962178499961738,
+   "name": "NB-LogReg binārs 1–3, apostrofi, C=4"
+  }
+ ],
+ "worst_errors_test_idx": [
+  15093,
+  24769,
+  15208,
+  3757,
+  23038,
+  20621,
+  8759,
+  9543,
+  11770,
+  18147
+ ]
+}
