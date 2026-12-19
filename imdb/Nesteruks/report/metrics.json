@@ -1,0 +1,44 @@
+{
+  "created": "2026-12-19T14:10:46.909938+00:00",
+  "seed": 42,
+  "quick": false,
+  "train_size": 25000,
+  "fit_size": 20000,
+  "validation_size": 5000,
+  "test_size": 25000,
+  "selected": {
+    "name": "03 \u00b7 Larger vocabulary",
+    "grams": [
+      1,
+      2
+    ],
+    "features": 100000,
+    "min_df": 2,
+    "stop": null,
+    "model": "lr",
+    "accuracy": 0.9066,
+    "f1": 0.9071016510841456,
+    "roc_auc": 0.9691055999999999,
+    "brier": 0.07367435214300444,
+    "seconds": 11.24,
+    "vocabulary": 100000
+  },
+  "test": {
+    "accuracy": 0.90524,
+    "f1": 0.9053649183078336,
+    "roc_auc": 0.9664401984000001,
+    "brier": 0.07554723557966814
+  },
+  "baseline_test": {
+    "accuracy": 0.88808,
+    "f1": 0.8877026810081875,
+    "roc_auc": 0.9558382208,
+    "brier": 0.08337751572819961
+  },
+  "python": "3.12.8",
+  "sklearn": "1.8.0",
+  "data_sha256": {
+    "test.parquet": "b52e26e2f872d282ffac460bf9770b25ac6f102cda0e6ca7158df98c94e8b3da",
+    "train.parquet": "db47d16b5c297cc0dd625e519c81319c24c9149e70e8496de5475f6fa928342c"
+  }
+}
