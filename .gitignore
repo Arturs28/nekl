@@ -3,6 +3,7 @@
 *.csv
 *.gz
 data/
+imdb/arturs_rudzitis/sentiment_model.joblib
 
 # Uztrenēti neironu tīklu svari
 *.pt
@@ -19,11 +20,3 @@ env/
 .vscode/
 .idea/
 .DS_Store
-
-# Vēl nerādītie darbi. Lai darbu parādītu, aizkomentē tā rindu ar #,
-# iecommito mapi kopā ar šo failu un papildini README.md.
-#/tic-tac-toe/
-#/blackjack/
-/imdb/
-/signs/
-/snake/
