@@ -3,6 +3,7 @@
 *.csv
 *.gz
 data/
+imdb/arturs_rudzitis/sentiment_model.joblib
 
 # Uztrenēti neironu tīklu svari
 *.pt
